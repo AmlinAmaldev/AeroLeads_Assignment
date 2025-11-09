@@ -9,8 +9,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from bs4 import BeautifulSoup
 import pandas as pd
-LINKEDIN_EMAIL = "amaldev980ads@gmail.com"   
-LINKEDIN_PASSWORD = "Amaldev@Linkedin2025"
+LINKEDIN_EMAIL = "your linkedin email id"   
+LINKEDIN_PASSWORD = "Your linkedin password"
 PROFILE_URLS = [
     "https://www.linkedin.com/in/aiswarya-a-pillai-6a6439258/?originalSubdomain=in", 
     "https://www.linkedin.com/in/able-gerard-saji/?originalSubdomain=in", 
